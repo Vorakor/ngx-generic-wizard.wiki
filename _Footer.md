@@ -1,5 +1,5 @@
-Coded by Sberube
+<p style="text-align: center;">Coded by Sberube</p>
 
-Any questions or issues should be emailed to the email listed below.
+<p style="text-align: center;">Any questions or issues should be emailed to the email listed below.</p>
 
-E: shaine@vorakortech.io
+<p style="text-align: center;">E: shaine@vorakortech.io</p>
