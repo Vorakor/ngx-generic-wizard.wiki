@@ -1,4 +1,4 @@
-<p align="center">Coded by Sberube</p>
+<p align="center">Coded by vorakor</p>
 
 <p align="center">Any questions or issues should be emailed to the email listed below.</p>
 
